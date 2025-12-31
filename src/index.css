@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-slate-900 text-slate-100 min-h-screen flex items-center justify-center font-sans antialiased;
+  background: radial-gradient(circle at top left, #1e293b, #0f172a);
+}
+
+/* Custom Scrollbar for Textareas */
+textarea::-webkit-scrollbar {
+  width: 8px;
+}
+
+textarea::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  @apply bg-slate-700 rounded-full hover:bg-slate-600 transition-colors;
+}
